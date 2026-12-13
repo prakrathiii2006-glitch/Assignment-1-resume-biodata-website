@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    background: #173b65;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #ffd166;
+}
+
+/* Home page */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #1769aa;
+}
+
+.hero h3 {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.profile-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #d8e5f4;
+    border: 4px solid #173b65;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    color: #173b65;
+    font-weight: bold;
+}
+
+.profile-circle.small {
+    width: 110px;
+    height: 110px;
+    margin: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #173b65;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #2869a5;
+}
+
+.btn.secondary {
+    background: #168c87;
+}
+
+/* Common page layout */
+
+.page-container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    color: #173b65;
+    font-size: 30px;
+}
+
+.resume-card,
+.biodata-card {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.resume-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #173b65;
+}
+
+.resume-header h1 {
+    color: #173b65;
+}
+
+section {
+    margin-top: 25px;
+}
+
+section h2,
+.section-title {
+    color: #173b65;
+    border-bottom: 2px solid #173b65;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+section h3 {
+    margin: 12px 0 5px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #e8eef6;
+    color: #173b65;
+}
+
+/* Skills */
+
+.skills,
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    margin: 15px 0;
+}
+
+.skills li,
+.hobbies li {
+    background: #e8eef6;
+    color: #173b65;
+    padding: 9px 16px;
+    border-radius: 5px;
+}
+
+/* Bio-data */
+
+.bio-profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bio-profile h2 {
+    color: #173b65;
+    margin-top: 12px;
+}
+
+.bio-table th {
+    width: 35%;
+}
+
+.declaration {
+    background: #f1f4f9;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.resume-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.print-area {
+    text-align: center;
+    padding: 25px;
+}
+
+button {
+    background: #173b65;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #2869a5;
+}
+
+/* Footer */
+
+footer {
+    background: #173b65;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Responsive design */
+
+@media(max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .resume-card,
+    .biodata-card {
+        padding: 18px;
+    }
+
+    .resume-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .resume-footer {
+        flex-direction: column;
+    }
+}
+
+/* Printing */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    header,
+    footer,
+    .print-area {
+        display: none !important;
+    }
+
+    .page-container {
+        margin: 0;
+        max-width: 100%;
+    }
+
+    .resume-card,
+    .biodata-card {
+        box-shadow: none;
+        padding: 10px;
+    }
+
+    section,
+    tr {
+        page-break-inside: avoid;
+    }
+
+}
+for this code .profile {
+    text-align: center;
+    margin: 20px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #333;
+}
+
+.profile h2 {
+    color: #333;
+    margin-top: 10px;
+}
